@@ -22,7 +22,7 @@
 
     Extract files to your ```rocketleague/TAGame/CookedPCConsole``` folder
 
-1. Install rocket league maps [rl_maps.zip]()
+1. Install rocket league maps [rl_maps.zip](https://drive.google.com/file/d/1gvVwKRhAEEwj8rYIG0cvMgEcI3MziGmw/view?usp=sharing)
 
     1. Create a folder called ```mods``` in your ```rocketleague/TAGame/CookedPCConsole``` folder
 
